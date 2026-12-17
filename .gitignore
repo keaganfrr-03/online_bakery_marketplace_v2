@@ -1,0 +1,6 @@
+# Never upload these: secrets and the local Python install
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
